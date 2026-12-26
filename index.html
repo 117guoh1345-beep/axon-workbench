@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <title>AXON Workbench — 桌面级多模态商业交付工作台</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307060a'/%3E%3Cpath d='M32 12L14 52h8.6l3.6-8.6h11.6l3.6 8.6H50L32 12zm-2.6 23.6L32 29.2l2.6 6.4h-5.2z' fill='%23ffffff'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <script>
+    // 官网线上配置：已接入百度网盘正式下载链接、提取码及微信收款/客服二维码
+    window.AXON_SITE_CONFIG = {
+      version: 'v1.1.0',
+      winZipName: 'Axon-Workbench-v1.1.0-win64-2.zip',
+      winDownloadUrl: 'https://pan.baidu.com/s/1CZGHWtgB-xacCKk9zfh-UQ?pwd=9j87',
+      winDownloadPwd: '9j87',
+      winDownloadQr: './qr-download-pan-clean.png?v=2',
+      wechatPayQr: './qr-wechat-pay-clean.png?v=2',
+      wechatContactQr: './qr-wechat-contact-clean.png?v=2',
+      wechatPayReceiver: 'AXON 官方',
+      wechatNote: '付款后扫码加微信发截图，立即发送专属 Ed25519 正版激活码',
+      buyLinks: {
+        freeTrial: 'https://pan.baidu.com/s/1CZGHWtgB-xacCKk9zfh-UQ?pwd=9j87',
+        cloudMonthly: 'wechat-pay',
+        cloudYearly: 'wechat-pay',
+        byokLifetime: 'wechat-pay',
+        byokYearly: 'wechat-pay',
+        studioMonthly: 'wechat-pay',
+        studioYearly: 'wechat-pay'
+      }
+    };
+  </script>
+  <div id="root"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
