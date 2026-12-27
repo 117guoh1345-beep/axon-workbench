@@ -10,21 +10,35 @@
 </head>
 <body>
   <script>
-    // 官网线上配置：已接入百度网盘正式下载链接、提取码及微信收款/客服二维码
+    // 官网线上配置：Windows 图形安装程序高速直链（免网盘）+ 微信正版收款/客服二维码
+    // 如后续切换为阿里云 OSS / 腾讯云 COS 默认域名直链，只需修改 directDownloadUrl 这一行！
     window.AXON_SITE_CONFIG = {
-      version: 'v1.1.0',
-      winZipName: 'Axon-Workbench-v1.1.0-win64-2.zip',
-      winDownloadUrl: 'https://pan.baidu.com/s/1CZGHWtgB-xacCKk9zfh-UQ?pwd=9j87',
-      winDownloadPwd: '9j87',
-      winDownloadQr: './qr-download-pan-clean.png?v=2',
+      version: 'v1.2.0',
+      winSetupName: 'AXON-Workbench-Setup-v1.2.0.exe',
+      winSetupSize: '~310 MB',
+      directDownloadUrl: 'https://github.com/117guoh1345-beep/axon-workbench/releases/download/v1.2.0/AXON-Workbench-Setup-v1.2.0.exe',
+      directDownloadLabel: '下载 Windows 安装程序 (v1.2.0 .exe)',
+      backupMirrors: [
+        {
+          label: '国内加速镜像（EdgeOne）',
+          url: 'https://edgeone.gh-proxy.org/https://github.com/117guoh1345-beep/axon-workbench/releases/download/v1.2.0/AXON-Workbench-Setup-v1.2.0.exe'
+        },
+        {
+          label: '香港高速镜像（HK）',
+          url: 'https://hk.gh-proxy.org/https://github.com/117guoh1345-beep/axon-workbench/releases/download/v1.2.0/AXON-Workbench-Setup-v1.2.0.exe'
+        }
+      ],
+      sha256Url: 'https://github.com/117guoh1345-beep/axon-workbench/releases/download/v1.2.0/SHA256SUMS.txt',
       wechatPayQr: './qr-wechat-pay-clean.png?v=2',
       wechatContactQr: './qr-wechat-contact-clean.png?v=2',
       wechatPayReceiver: 'AXON 官方',
-      wechatNote: '付款后扫码加微信发截图，立即发送专属 Ed25519 正版激活码',
+      wechatNote: '付款后扫码加微信发截图，立即发送专属 Ed25519 商业授权码或积分兑换码',
       buyLinks: {
-        freeTrial: 'https://pan.baidu.com/s/1CZGHWtgB-xacCKk9zfh-UQ?pwd=9j87',
+        freeTrial: 'direct-download',
         cloudMonthly: 'wechat-pay',
         cloudYearly: 'wechat-pay',
+        topup500: 'wechat-pay',
+        topup1500: 'wechat-pay',
         byokLifetime: 'wechat-pay',
         byokYearly: 'wechat-pay',
         studioMonthly: 'wechat-pay',
